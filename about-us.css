@@ -1,0 +1,103 @@
+.about-story {
+  max-width: 1200px;
+  width: 100%; /* Đảm bảo co giãn tốt trên màn hình nhỏ */
+  margin: auto;
+  padding: 60px 20px;
+}
+
+/* Layout section */
+.story-section {
+  display: flex;
+  align-items: center;
+  gap: 80px; /* Tăng khoảng cách để giao diện thoáng hơn */
+  margin-bottom: 120px;
+}
+
+/* section so le - Sửa lại để hiển thị đúng hiệu ứng đảo bên */
+.story-section.reverse {
+  flex-direction: row-reverse;
+}
+
+/* text */
+.story-text {
+  flex: 1;
+  color: #40513b;
+}
+
+.story-text h2 {
+  font-size: 30px; /* Tăng nhẹ tiêu đề để cân đối với nội dung mới */
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #40513b;
+  font-family: 'Playfair Display', serif; /* Font chữ sang trọng cho tiêu đề */
+}
+
+.story-text p {
+  font-size: 15px; /* Tăng từ 13px lên 18px để dễ đọc hơn */
+  line-height: 1.8;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+/* image */
+.story-image {
+  flex: 1;
+}
+
+.story-image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1); /* Thêm bóng mờ cho ảnh nổi bật */
+}
+
+/* mission */
+.story-mission {
+  text-align: center;
+  max-width: 900px;
+  margin: 80px auto 0;
+  color: #40513b;
+}
+
+.story-mission h2 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.story-mission p {
+  font-size: 15px; /* Đồng bộ kích thước chữ nội dung */
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.mission-image {
+  margin-top: 50px;
+}
+
+.mission-image img {
+  width: 100%;
+  max-width: 1000px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+/* ============================= */
+/* SCROLL ANIMATION */
+/* ============================= */
+.animate-left,
+.animate-right,
+.animate-up {
+  opacity: 0;
+  transition: all 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94); /* Hiệu ứng mượt hơn */
+}
+
+.animate-left { transform: translateX(-80px); }
+.animate-right { transform: translateX(80px); }
+.animate-up { transform: translateY(80px); }
+
+.show {
+  opacity: 1;
+  transform: translate(0,0);
+}
